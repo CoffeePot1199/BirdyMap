@@ -149,6 +149,7 @@ def load_sightings(
                 "decimalLongitude",
                 "eventDate",
             ],
+            config_file="/tmp/galah_config.ini",
         )
 
     except Exception as exc:
