@@ -1,0 +1,1 @@
+"""BirdyMap application package."""
