@@ -43,8 +43,6 @@ GALAH_CONFIG_FILE = "/tmp/galah_config.ini"
 if not os.path.exists(GALAH_CONFIG_FILE):
     with open(GALAH_CONFIG_FILE, "w", encoding="utf-8") as config_file:
         config_file.write("")
-st.write("Debug: ALA email loaded:", bool(galah_email))
-st.write("Debug: ALA email length:", len(galah_email.strip()))
 galah.galah_config(
     email=galah_email,
     data_profile="CSDM",
