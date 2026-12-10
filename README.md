@@ -2,6 +2,14 @@
 
 BirdyMap is an interactive birdwatching and occurrence-exploration application built with Streamlit. It lets users search for Australian bird species, explore occurrence records on interactive maps, identify sighting hotspots, and examine relationships between sightings and weather conditions.
 
+## Live Demo
+
+🚀 **Try BirdyMap here:**
+https://birdymap.streamlit.app/
+
+Explore Australian bird sightings, interactive maps,
+hotspots and weather correlations.
+
 ## Features
 
 - Search bird taxa using the Atlas of Living Australia (ALA)
