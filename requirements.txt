@@ -2,7 +2,7 @@ streamlit
 streamlit-option-menu
 pandas
 numpy
-galah
+galah==0.13.0
 requests
 pydeck
 altair
