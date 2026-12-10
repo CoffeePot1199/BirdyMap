@@ -36,7 +36,19 @@ try:
 except Exception:
     galah_email = os.getenv("GALAH_EMAIL", "")
 
-galah.galah_config(email=galah_email, data_profile="CSDM")
+# Use a writable location for Galah's configuration.
+GALAH_CONFIG_FILE = "/tmp/galah_config.ini"
+
+# Create the file if it does not already exist.
+if not os.path.exists(GALAH_CONFIG_FILE):
+    with open(GALAH_CONFIG_FILE, "w", encoding="utf-8") as config_file:
+        config_file.write("")
+
+galah.galah_config(
+    email=galah_email,
+    data_profile="CSDM",
+    config_file=GALAH_CONFIG_FILE,
+)
 
 # IMPORTANT: Make sure you have installed the following modules!
 # pandas for data processing
